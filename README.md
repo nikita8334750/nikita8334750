@@ -1,14 +1,22 @@
 # Привет, я Никита
 
-Работаю с сигналами в MATLAB, пишу утилиты и Telegram-ботов на Python, экспериментирую с электроникой на ESP32.
+Работаю с обработкой сигналов в MATLAB и электроникой на ESP32. На Python пишу Telegram-ботов, симуляторы и консольные утилиты.
 
-## Избранные проекты
+## Сигналы и электроника
 
-| Проект | Задача | Инструменты |
-| --- | --- | --- |
-| [Спектральный анализ](https://github.com/nikita8334750/project-lab/blob/main/LR3_variant2_master_updated.m) | Найти основную частоту сигнала и восстановить гармонику | MATLAB, Simulink |
-| [Умное освещение](https://github.com/nikita8334750/project-lab/tree/codex/create-firmware-for-smart-led-lighting) | Управлять адресной светодиодной лентой по сети | ESP32, PlatformIO, MQTT |
-| [Конвертер валют](https://github.com/nikita8334750/project-lab/tree/codex/build-telegram-currency-converter-bot) | Следить за курсами и получать уведомления в Telegram | Python, Telegram |
-| [Видео для автомагнитол](https://github.com/nikita8334750/project-lab/tree/codex/create-car-ts-audio-fix-project-structure) | Подготовить видео со звуком для воспроизведения в формате MPEG-TS | Python, FFmpeg |
+- **[Спектральный анализ сигналов](https://github.com/nikita8334750/matlab-spectral-analysis)** — Восстановление гармоники из спектра сигнала.
+- **[Умное освещение](https://github.com/nikita8334750/esp32-smart-led)** — Управление лентой WS2812B через MQTT и HTTP.
+- **[Спидометр W212](https://github.com/nikita8334750/w212-speedometer)** — Воспроизведение поездки по данным CSV.
 
-[Все проекты и варианты реализации →](https://github.com/nikita8334750/project-lab)
+## Telegram-боты
+
+- **[Telegram-помощник](https://github.com/nikita8334750/telegram-task-assistant)** — Напоминания и поиск по заметкам на русском языке.
+- **[Конвертер валют](https://github.com/nikita8334750/telegram-currency-bot)** — Пересчёт сумм и уведомления об изменениях курса.
+
+## Транспорт и утилиты
+
+- **[Пассажирские перевозки](https://github.com/nikita8334750/passenger-logistics)** — Поиск рейсов с пересадками и бронирование мест.
+- **[Видео для автомагнитолы](https://github.com/nikita8334750/car-ts-audio-fix)** — Преобразование звуковых дорожек для MPEG-TS.
+- **[Архиватор TAR](https://github.com/nikita8334750/tar-compressor)** — Упаковка каталогов с Zstandard, XZ или gzip.
+
+[Каталог с архивами всех проектов →](https://github.com/nikita8334750/project-lab)
